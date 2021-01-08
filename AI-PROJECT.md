@@ -10,23 +10,23 @@
 
 **Project goal:** Define the high-level goal of the project.
 
-- [ ] Objectives:
+- [ ] **Objectives:**
 
 - Break out the project goal into more specific objectives
 - [insert]
 - [insert]
 - [insert]
 
-- [ ] Constraints:
+- [ ] **Constraints:**
 
 - Define contraints like budget, time, abilities, regulations, etc.
 - [insert]
 - [insert]
 - [insert]
 
-- [ ]  Assumptions:
+- [ ]  **Assumptions:**
 
-- List of assumtions outside the scope of the project.
+- List of assumptions outside the scope of the project.
 - Example: Contractor will provide tools and materials
 - [insert]
 
@@ -34,19 +34,10 @@
 
 ##  Planning the Project
 
-- [ ]  Project Scope
-
-- [ ] In Scope:
-
-- Define actions within the scope of the project.
+- [ ]  **Project Scope**
 - [insert]
 - [insert]
 
-- [ ]  Out of Scope:
-
-- Define actions outside the scope of the project.
-- [insert]
-- [insert]
 
 **Risk Identification Chart** (Quality, Cost, Time)
 
@@ -66,13 +57,13 @@
 
 ##  Implementing the Project Plan
 
-- [ ]  Deliverables:
+- [ ]  **Deliverables:**
 
 - Define specific completed deliverables by the end of the project.
 - [insert]
 - [insert]
 
-- [ ]   Tasks and Estimated Costs
+- [ ]   **Tasks and Estimated Costs**
 
 | Task | Estimated Costs | Notes |
 |------|-----------------|-------|
@@ -81,7 +72,7 @@
 |**TOTAL**|**$1,250**|*estimated*|
 
 
-- [ ]   Milestone Chart
+- [ ]   **Milestone Chart**
 
 | Milestone | Scheduled Completion | Actual Completion |
 |-----------|----------------------|-------------------|
