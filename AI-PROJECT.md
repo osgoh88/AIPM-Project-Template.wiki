@@ -2,13 +2,13 @@
 
 ## Defining the Project
 
-- [ ] Project Planning Summary
+**- [ ] Project Summary**
 
 **Customer:** [insert]
 
 **Project name:** [insert]
 
-**Project goal:** Define the high level goal of the project.
+**Project goal:** Define the high-level goal of the project.
 
 - [ ] Objectives:
 
