@@ -82,7 +82,7 @@
 
 ##  Completing the Project
 
-** Closing Checklist** 
+**Closing Checklist**
 
 - [ ]  All Deliverables Checked and Tested for Quality Requirements
 - [ ]  Get Customer/Management/Stakeholder Sign-Off
