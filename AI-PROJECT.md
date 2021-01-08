@@ -12,7 +12,7 @@
 - [insert Project Manager]
 - [insert Member Name]
 - [insert Member Name]
--  [insert Member Name]
+- [insert Member Name]
 
 - [ ] **Objectives:**
 
@@ -20,20 +20,6 @@
 - [insert]
 - [insert]
 - [insert]
-
-- [ ] **Constraints:**
-
-- Define contraints like budget, time, abilities, regulations, etc.
-- [insert]
-- [insert]
-- [insert]
-
-- [ ]  **Assumptions:**
-
-- List of assumptions outside the scope of the project.
-- Example: Contractor will provide tools and materials
-- [insert]
-
 
 
 ##  Planning the Project
