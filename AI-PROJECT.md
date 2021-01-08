@@ -59,7 +59,7 @@
 
 - [ ]  **Deliverables:**
 
-- Define specific completed deliverables by the end of the project.
+- [insert] Define specific completed deliverables by the end of the project.
 - [insert]
 - [insert]
 
