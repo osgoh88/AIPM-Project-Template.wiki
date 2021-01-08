@@ -2,7 +2,7 @@
 
 ## Defining the Project
 
-**- [ ] Project Summary**
+- [ ] **Project Summary**
 
 **Customer:** [insert]
 
