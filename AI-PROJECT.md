@@ -1,8 +1,8 @@
-# # PROJECT OVERVIEW 
+# PROJECT OVERVIEW 
 
 ## Defining the Project
 
-**- [ ] Project Summary**
+- [ ] Project Summary
 
 **Customer:** [insert]
 
@@ -13,9 +13,9 @@
 - [ ] Objectives:
 
 - Break out the project goal into more specific objectives
-- [insert]
-- [insert]
-- [insert]
+* [insert]
+* [insert]
+* [insert]
 
 - [ ] Constraints:
 
