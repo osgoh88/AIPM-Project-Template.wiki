@@ -13,9 +13,9 @@
 - [ ] Objectives:
 
 - Break out the project goal into more specific objectives
-* [insert]
-* [insert]
-* [insert]
+- [insert]
+- [insert]
+- [insert]
 
 - [ ] Constraints:
 
@@ -59,9 +59,9 @@
 
 ** Project Planning Summary** 
 
-| Component or Step | Budget | Schedule | Resposibility |
-|-------------------|--------|----------|---------------|
-|                   |        |          |               |
+| Component or Step | Budget | Schedule | Responsibility |
+|-------------------|--------|----------|----------------|
+|                   |        |          |                |
 
 
 ##  Implementing the Project Plan
