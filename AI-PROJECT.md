@@ -24,9 +24,15 @@
 
 ##  Planning the Project
 
+- [ ]  **Project Management Best Practise**
+- [insert Best Practise of Project Management include Initiating processes, planning, executing processes, monitoring and controlling processes and closing processes).]
+
 - [ ]  **Project Scope**
 - [insert]
 - [insert]
+
+- [ ]  **Project Management Life-Cycle**
+- [insert Work Breakdown Structure (WBS) for each of the given tasks with diagram]
 
 
 - [ ] **Risk Identification Chart** (Quality, Cost, Time)
