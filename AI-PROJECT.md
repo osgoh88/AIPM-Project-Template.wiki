@@ -8,7 +8,7 @@
 
 **Project name:** [insert]
 
-**Project goal:** Define the high-level goal of the project.
+**Team Members:** [insert]
 
 - [ ] **Objectives:**
 
