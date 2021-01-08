@@ -1,7 +1,6 @@
-# PROJECT OVERVIEW 
+# # PROJECT OVERVIEW 
 
-
-##  Planning the Project
+## Defining the Project
 
 - [ ] Project Planning Summary
 
@@ -30,6 +29,10 @@
 - List of assumtions outside the scope of the project.
 - Example: Contractor will provide tools and materials
 - [insert]
+
+
+
+##  Planning the Project
 
 - [ ]  Project Scope
 
