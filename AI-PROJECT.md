@@ -8,10 +8,11 @@
 
 **Project name:** [insert]
 
-**Team Members:** [insert Project Manager]
-                  [insert Member Name]
-                  [insert Member Name]
-                  [insert Member Name]
+**Team Members:** 
+- [insert Project Manager]
+- [insert Member Name]
+- [insert Member Name]
+-  [insert Member Name]
 
 - [ ] **Objectives:**
 
