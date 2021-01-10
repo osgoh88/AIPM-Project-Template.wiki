@@ -28,6 +28,7 @@
 
 - [ ]  **Project Management Life-Cycle**
 - [insert Work Breakdown Structure (WBS) for each of the given tasks with Gantt Chart (Screen capture & attached source file, excel or MS Project) for Scope and Plan Project Management. The Gantt Chart includes activities, milestones, summary tasks, Durations of tasks and, etc]
+
 [![Gantt Chart](https://www.projectmanager.com/wp-content/uploads/2018/05/online-project-planning-software.jpg)
 
 
@@ -80,7 +81,12 @@
 
 **Project Design and coding**
 - [ ]   [INSERT your Design - Diagrams]
+
+[![Coding](https://ulearn-ictm.utem.edu.my/sem1202021/pluginfile.php/93259/mod_page/content/20/ml-project-management.png)
+
 - [ ]   [INSERT your coding - screen capture of your coding]
+
+[![Coding](https://codinglab.jp/wp-content/uploads/2018/05/python.png)
 
 
 **Project Result**
