@@ -100,7 +100,7 @@
 
 
 ## F.   PROJECT PRESENTATION 
-- [ ]  [Embed youtube video] or [insert your youtube video link]
+- [ ]  [Embed youtube video] or [insert your youtube video link like the example below]````````
 
-[![AI PROJECT VIDEO](https://img.youtube.com/vi/1ByNYN1LQAI/0.jpg)](http://www.youtube.com/watch?v=1ByNYN1LQAI "AI PROJECT VIDEO")
+[![Ideaku](https://img.youtube.com/vi/1ByNYN1LQAI/0.jpg)](http://www.youtube.com/watch?v=1ByNYN1LQAI "Ideaku")
 
