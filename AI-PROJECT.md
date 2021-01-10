@@ -1,6 +1,6 @@
 # PROJECT OVERVIEW 
 
-## Defining the Project
+## A. DEFINING THE PROJECT 
 
 - [ ] **Project Summary**
 
@@ -24,7 +24,7 @@
 
 
 
-##  Planning the Project
+##  B. PLANNING THE PROJECT 
 
 - [ ]  **Project Management Best Practise**
 - [insert Best Practise of Project Management Life-cycle include Initiating processes, planning, executing processes, monitoring and controlling processes and closing processes (attach a Screen capture of the diagram).]
@@ -55,7 +55,7 @@
 |                    |        |          |                |
 
 
-##  Implementing the Project Plan
+## C.  IMPLEMENTING THE PROJECT PLAN 
 
 - [ ]  **Deliverables:**
 
@@ -79,16 +79,28 @@
 |           |                      |                   |
 
 
+## D.  EXECUTING THE PROJECT
 
-##  Completing the Project
+**Project Design and coding**
+- [ ]   [INSERT your Design - Diagrams]
+- [ ]   [INSERT your coding - screen capture of your coding]
+
+
+**Project Result**
+- [ ]   [INSERT your output or result from your project]
+
+
+## E.  COMPLETING THE PROJECT
 
 **Closing Checklist**
 
-- [ ]  All Deliverables Checked and Tested for Quality Requirements
-- [ ]  Get Customer/Management/Stakeholder Sign-Off
-- [ ]  Reassign Personnel, Dispose of Surplus Equipment/Materials, and Release Facilities
-- [ ]  Document Project (*Problems, Lessons Learned, Etc.*)
-- [ ]  Report Final Project Status and Outcome to Customer/Management/Stakeholders
-- [ ]  Declare Project Completed
+a. Acceptance/Project Completion Form Sign-Off (insert FORM)
+b. Lessons Learned Document (insert DOC)
+c. Final Project Report (insert REPORT)
+d. Close Contract (insert CONTRACT)
 
+
+## F.   PROJECT PRESENTATION 
+
+[Embed youtube video] or [insert your youtube video link]
 
