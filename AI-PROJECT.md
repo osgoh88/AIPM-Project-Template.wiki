@@ -100,6 +100,5 @@
 
 
 ## F.   PROJECT PRESENTATION 
-
-[Embed youtube video] or [insert your youtube video link]
+- [ ]  [Embed youtube video] or [insert your youtube video link]
 
