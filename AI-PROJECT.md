@@ -102,5 +102,5 @@
 ## F.   PROJECT PRESENTATION 
 - [ ]  [Embed youtube video] or [insert your youtube video link]
 
-[![AI PROJECT VIDEO](http://img.youtube.com/vi/1ByNYN1LQAI/0.jpg]
+[![AI PROJECT VIDEO](https://img.youtube.com/vi/1ByNYN1LQAI/0.jpg]
 
