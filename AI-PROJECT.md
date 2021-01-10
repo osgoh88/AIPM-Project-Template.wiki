@@ -26,12 +26,9 @@
 
 ##  B. PLANNING THE PROJECT 
 
-- [ ]  **Project Management Best Practise**
-- [insert Best Practise of Project Management Life-cycle include Initiating processes, planning, executing processes, monitoring and controlling processes and closing processes (attach a Screen capture of the diagram).]
-
-
 - [ ]  **Project Management Life-Cycle**
 - [insert Work Breakdown Structure (WBS) for each of the given tasks with Gantt Chart (Screen capture & attached source file, excel or MS Project) for Scope and Plan Project Management. The Gantt Chart includes activities, milestones, summary tasks, Durations of tasks and, etc]
+[![Gantt Chart](https://www.projectmanager.com/wp-content/uploads/2018/05/online-project-planning-software.jpg)
 
 
 - [ ] **Risk Identification Chart** (Quality, Cost, Time)
@@ -100,7 +97,8 @@
 
 
 ## F.   PROJECT PRESENTATION 
-- [ ]  [Embed youtube video] or [insert your youtube video link like the example below]````````
+- [ ]  [Embed youtube video] or [insert your youtube video link like the example below]
 
 [![Ideaku](https://img.youtube.com/vi/1ByNYN1LQAI/0.jpg)](http://www.youtube.com/watch?v=1ByNYN1LQAI "Ideaku")
+
 
