@@ -82,11 +82,11 @@
 **Project Design and coding**
 - [ ]   [INSERT your Design - Diagrams]
 
-[![Coding](https://d2h0cx97tjks2p.cloudfront.net/blogs/wp-content/uploads/sites/2/2020/07/python-project-real-time-face-mask-detection.jpg)]
+![Coding](https://d2h0cx97tjks2p.cloudfront.net/blogs/wp-content/uploads/sites/2/2020/07/python-project-real-time-face-mask-detection.jpg)
 
 - [ ]   [INSERT your coding - screen capture of your coding]
 
-[![Coding](https://codinglab.jp/wp-content/uploads/2018/05/python.png)]
+![Coding](https://codinglab.jp/wp-content/uploads/2018/05/python.png)
 
 
 **Project Result**
