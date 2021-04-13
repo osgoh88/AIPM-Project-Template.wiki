@@ -28,7 +28,7 @@ As for now, you as a Data Scientist or Machine Learning Engineer or Practitioner
 
 
 
-![Coding](https://ulearn-ictm.utem.edu.my/sem1202021/draftfile.php/15460/user/draft/142385515/facemask-output.png)
+![Coding](https://miro.medium.com/max/1400/1*fyfSOSKswsmV0n7Wdy6R4Q.jpeg)
 Figure 1 shows the AI output of detecting which user is not wearing a face mask or inappropriate face mask.
 
 
