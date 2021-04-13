@@ -1,8 +1,8 @@
-# BITI1113 PROJECT: Face Mask Detection using Convolutional Neural Network (CNN) 
+# FACE MASK DETECTION USING DEEP LEARNING 
 
 ## A. PROJECT SUMMARY
 
-**Project Title:** Face Mask Detection using Convolutional Neural Network (CNN) 
+**Project Title:** Face Mask Detection using Deep Learning
 
 **Team Members:** 
 - [insert Member Name]
