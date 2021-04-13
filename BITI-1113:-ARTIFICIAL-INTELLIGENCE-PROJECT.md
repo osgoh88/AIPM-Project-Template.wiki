@@ -28,7 +28,7 @@ As for now, you as a Data Scientist or Machine Learning Engineer or Practitioner
 
 
 
-![Coding](https://d2h0cx97tjks2p.cloudfront.net/blogs/wp-content/uploads/sites/2/2020/07/python-project-real-time-face-mask-detection.jpg)
+![Coding](https://ulearn-ictm.utem.edu.my/sem1202021/draftfile.php/15460/user/draft/142385515/facemask-output.png)
 Figure 1 shows the AI output of detecting which user is not wearing a face mask or inappropriate face mask.
 
 
