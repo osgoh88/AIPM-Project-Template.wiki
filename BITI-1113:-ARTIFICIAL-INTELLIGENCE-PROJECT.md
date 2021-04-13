@@ -18,7 +18,7 @@
 - [insert]
 
 
-##  B. ABSTRACT OF THE PROJECT
+##  B. ABSTRACT 
 
 In late December 2019, a previous unidentified coronavirus, currently named as the 2019 novel coronavirus, emerged from Wuhan, China, and resulted in a formidable outbreak in many cities in China and expanded globally, including Thailand, Republic of Korea, Japan, United States, Philippines, Viet Nam, and our country (as of 2/6/2020 at least 25 countries). Covid-19 are Person-to-person transmission may occur through droplet or contact transmission and if there is a lack of stringent infection control or if no proper personal protective equipment available, it may jeopardize the first-line healthcare workers.
 
@@ -27,58 +27,33 @@ The best safety measure that can be taken is enforcing the people to wear a face
 As for now, you as a Data Scientist or Machine Learning Engineer or Practitioner are going to use AI technology to recognize people whether they are wearing face mask or not in the public or open space.
 
 
-
 ![Coding](https://miro.medium.com/max/1400/1*fyfSOSKswsmV0n7Wdy6R4Q.jpeg)
 Figure 1 shows the AI output of detecting which user is not wearing a face mask or inappropriate face mask.
 
 
+## C.  DATASET AND DATA MODEL
+
+- [ ]  **DATASET:**
+
+In this project, we’ll discuss our two-phase COVID-19 face mask detector, detailing how our computer vision/deep learning pipeline will be implemented.
+
+From there, we’ll review the dataset we’ll be using to train our custom face mask detector.
+
+I’ll then show you how to implement a Python script to train a face mask detector on our dataset using Keras and TensorFlow.
+
+We’ll use this Python script to train a face mask detector and review the results.
+
+Given the trained COVID-19 face mask detector, we’ll proceed to implement two more additional Python scripts used to:
+
+- Detect COVID-19 face masks in images
+- Detect face masks in real-time video streams
+
+We’ll wrap up the post by looking at the results of applying our face mask detector.
 
 
+There are two-phase COVID-19 face mask detector as show in Figure 2:
 
-- [ ] **Risk Identification Chart** (Quality, Cost, Time)
-
-| Control Element | What is likely to go wrong? | How and when will I know? | What will I do about it? |
-|-----------------|-----------------------------|---------------------------|--------------------------|
-| Quality         |                             |                           |                          |
-| Cost            |                             |                           |                          |
-| Time            |                             |                           |                          |
-
-
-- [ ]  **Responsibility Assignment Matrices (RAM) :**
-- [insert RAM Table include Resource Responsibility, Task/Deliverable (attach a Screen capture of the table).]
-- [Insert List for each of the members for their Roles and Responsibilities).]
-	
-
-- [ ]  **Project Planning Summary:**
-
-| Modules/Components | Budget | Schedule | Responsibility |
-|--------------------|--------|----------|----------------|
-|                    |        |          |                |
-
-
-## C.  IMPLEMENTING THE PROJECT PLAN 
-
-- [ ]  **Deliverables:**
-
-- [insert] Define specific completed deliverables by the end of the project.
-- [insert]
-- [insert]
-
-- [ ]   **Tasks and Estimated Costs**
-
-| Task | Estimated Costs | Notes |
-|------|-----------------|-------|
-|Furniture|$1,000| |
-|Decorations|$250|*wall art*|
-|**TOTAL**|**$1,250**|*estimated*|
-
-
-- [ ]   **Milestone Chart**
-
-| Milestone | Scheduled Completion | Actual Completion |
-|-----------|----------------------|-------------------|
-|           |                      |                   |
-
+![Figure 2](https://www.pyimagesearch.com/wp-content/uploads/2020/04/face_mask_detection_phases.png)
 
 ## D.  EXECUTING THE PROJECT
 
