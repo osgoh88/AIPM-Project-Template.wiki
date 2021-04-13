@@ -157,7 +157,7 @@ From there, open up a terminal, and execute the following command:
 - Epoch 20/20
 - 34/34 [==============================] - 28s 838ms/step - loss: 0.0717 - accuracy: 0.9710 - val_loss: 0.0270 - val_accuracy: 0.9922
 - [INFO] evaluating network...
--              precision    recall  f1-score   support
+-               precision     recall   f1-score   support
 -    with_mask       0.99      1.00      0.99       138
 - without_mask       1.00      0.99      0.99       138
 -     accuracy                           0.99       276
@@ -167,6 +167,7 @@ From there, open up a terminal, and execute the following command:
 
 
 ![Figure 4](https://www.pyimagesearch.com/wp-content/uploads/2020/04/face_mask_detector_plot.png)
+
 Figure 4: Figure 10: COVID-19 face mask detector training accuracy/loss curves demonstrate high accuracy and little signs of overfitting on the data
 
 As you can see, we are obtaining ~99% accuracy on our test set.
