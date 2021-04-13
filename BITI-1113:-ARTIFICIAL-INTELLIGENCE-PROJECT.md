@@ -31,9 +31,7 @@ As for now, you as a Data Scientist or Machine Learning Engineer or Practitioner
 Figure 1 shows the AI output of detecting which user is not wearing a face mask or inappropriate face mask.
 
 
-## C.  DATASET AND TRAINING
-
-- [ ]  **DATASET:**
+## C.  DATASET
 
 In this project, we’ll discuss our two-phase COVID-19 face mask detector, detailing how our computer vision/deep learning pipeline will be implemented.
 
@@ -51,7 +49,7 @@ Given the trained COVID-19 face mask detector, we’ll proceed to implement two 
 We’ll wrap up the post by looking at the results of applying our face mask detector.
 
 
-There are two-phase COVID-19 face mask detector as shown in Figure 2:
+There is two-phase COVID-19 face mask detector as shown in Figure 2:
 
 ![Figure 2](https://www.pyimagesearch.com/wp-content/uploads/2020/04/face_mask_detection_phases.png)
 Figure 2: Phases and individual steps for building a COVID-19 face mask detector with computer vision and deep learning 
@@ -68,6 +66,7 @@ We’ll review each of these phases and associated subsets in detail in the rema
 Our COVID-19 face mask detection dataset as shown in Figure 3:
 
 ![Figure 3](https://www.pyimagesearch.com/wp-content/uploads/2020/04/face_mask_detection_dataset.jpg)
+
 Figure 3: A face mask detection dataset consists of “with mask” and “without mask” images. 
 
 The dataset we’ll be using here today was created by PyImageSearch reader Prajna Bhandary.
@@ -123,7 +122,9 @@ We’ll be reviewing three Python scripts in this tutorial:
 
 In the next two sections, we will train our face mask detector.
 
-- [ ]  **TRAINING THE COVID-19 FACE MASK DETECTION:**
+
+
+## E   TRAINING THE COVID-19 FACE MASK DETECTION
 
 We are now ready to train our face mask detector using Keras, TensorFlow, and Deep Learning.
 
@@ -174,7 +175,8 @@ Looking at Figure 4, we can see there are little signs of overfitting, with the 
 
 Given these results, we are hopeful that our model will generalize well to images outside our training and testing set.
 
-## E.  RESULT AND CONCLUSION
+
+## F.  RESULT AND CONCLUSION
 
 Detecting COVID-19 face masks with OpenCV in real-time
 
@@ -192,7 +194,7 @@ In Figure 5, you can see that our face mask detector is capable of running in re
 
 
 
-## F.   PROJECT PRESENTATION 
+## G.   PROJECT PRESENTATION 
 
 In this project, you learned how to create a COVID-19 face mask detector using OpenCV, Keras/TensorFlow, and Deep Learning.
 
