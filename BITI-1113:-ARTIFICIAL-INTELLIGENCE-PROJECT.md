@@ -1,35 +1,39 @@
-# PROJECT OVERVIEW 
+# BITI 1113 PROJECT
 
 ## A. DEFINING THE PROJECT 
 
 - [ ] **Project Summary**
 
-**Customer:** [insert]
-
-**Project name:** [insert]
+**Project Title:** Face Mask Detection using Convolutional Neural Network (CNN) 
 
 **Team Members:** 
-- [insert Project Manager]
+- [insert Member Name]
 - [insert Member Name]
 - [insert Member Name]
 - [insert Member Name]
 
 
 - [ ] **Objectives:**
-
 - Break out the project goal into more specific objectives
 - [insert]
 - [insert]
 - [insert]
 
 
+##  B. ABSTRACT OF THE PROJECT
 
-##  B. PLANNING THE PROJECT 
+- In late December 2019, a previous unidentified coronavirus, currently named as the 2019 novel coronavirus, emerged from Wuhan, China, and resulted in a formidable outbreak in many cities in China and expanded globally, including Thailand, Republic of Korea, Japan, United States, Philippines, Viet Nam, and our country (as of 2/6/2020 at least 25 countries). Covid-19 are Person-to-person transmission may occur through droplet or contact transmission and if there is a lack of stringent infection control or if no proper personal protective equipment available, it may jeopardize the first-line healthcare workers.
 
-- [ ]  **Project Management Life-Cycle**
-- [insert Work Breakdown Structure (WBS) for each of the given tasks with Gantt Chart (Screen capture & attached source file, excel or MS Project) for Scope and Plan Project Management. The Gantt Chart includes activities, milestones, summary tasks, Durations of tasks and, etc]
+-  The best safety measure that can be taken is enforcing the people to wear a face mask whenever they are outside to slow down the COVID-19 infection rate. Mask wearing significantly reduced the amounts of various airborne viruses coming from infected patients, measured using the breath-capturing "Gesundheit II machine" developed by Dr. Don Milton, a professor of applied environmental health and a senior author of the study published April 3 in the journal Nature Medicine. In short, masks can help prevent the spread of COVID-19 and that the more people wearing masks, the better.
 
-[![Gantt Chart](https://www.projectmanager.com/wp-content/uploads/2018/05/online-project-planning-software.jpg)
+- As for now, you as a Data Scientist or Machine Learning Engineer or Practitioner are going to use AI technology to recognize people whether they are wearing face mask or not in the public or open space.
+
+[![Gantt Chart](https://ulearn-ictm.utem.edu.my/sem1202021/draftfile.php/15460/user/draft/142385515/facemask-output.png)
+
+Figure 1 shows the AI output of detecting which user is not wearing a face mask or inappropriate face mask.
+
+
+
 
 
 - [ ] **Risk Identification Chart** (Quality, Cost, Time)
