@@ -194,7 +194,8 @@ In Figure 5, you can see that our face mask detector is capable of running in re
 ## F.   PROJECT PRESENTATION 
 - [ ]  [Embed youtube video] or [insert your youtube video link like the example below]
 
-[![facemask](https://www.youtube.com/watch?v=zASets2XGAI "facemask")
+[![Ideaku](https://img.youtube.com/vi/1ByNYN1LQAI/0.jpg)](https://www.youtube.com/watch?v=zASets2XGAI "Ideaku")
+
 
 
 
