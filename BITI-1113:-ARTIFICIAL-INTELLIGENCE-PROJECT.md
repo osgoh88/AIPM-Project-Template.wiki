@@ -90,24 +90,24 @@ To help keep her spirits up, Prajna decided to distract herself by applying comp
 ## D.   PROJECT STRUCTURE
 
 The following directory is our structure of our project:
-$ tree --dirsfirst --filelimit 10
-.
-├── dataset
-│   ├── with_mask [690 entries]
-│   └── without_mask [686 entries]
-├── examples
-│   ├── example_01.png
-│   ├── example_02.png
-│   └── example_03.png
-├── face_detector
-│   ├── deploy.prototxt
-│   └── res10_300x300_ssd_iter_140000.caffemodel
-├── detect_mask_image.py
-├── detect_mask_video.py
-├── mask_detector.model
-├── plot.png
-└── train_mask_detector.py
-5 directories, 10 files
+- $ tree --dirsfirst --filelimit 10
+- .
+- ├── dataset
+- │   ├── with_mask [690 entries]
+- │   └── without_mask [686 entries]
+- ├── examples
+- │   ├── example_01.png
+- │   ├── example_02.png
+- │   └── example_03.png
+- ├── face_detector
+- │   ├── deploy.prototxt
+- │   └── res10_300x300_ssd_iter_140000.caffemodel
+- ├── detect_mask_image.py
+- ├── detect_mask_video.py
+- ├── mask_detector.model
+- ├── plot.png
+- └── train_mask_detector.py
+- 5 directories, 10 files
 
 
 The dataset/ directory contains the data described in the “Our COVID-19 face mask detection dataset” section.
@@ -172,7 +172,7 @@ Figure 4: Figure 10: COVID-19 face mask detector training accuracy/loss curves d
 
 As you can see, we are obtaining ~99% accuracy on our test set.
 
-Looking at Figure 4, we can see there are little signs of overfitting, with the validation loss lower than the training loss (a phenomenon I discuss in this blog post).
+Looking at Figure 4, we can see there are little signs of overfitting, with the validation loss lower than the training loss. 
 
 Given these results, we are hopeful that our model will generalize well to images outside our training and testing set.
 
