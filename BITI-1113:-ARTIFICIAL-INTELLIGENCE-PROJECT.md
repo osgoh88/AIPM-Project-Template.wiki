@@ -1,4 +1,4 @@
-# BITI 1113 PROJECT
+# BITI1113 PROJECT: Face Mask Detection using Convolutional Neural Network (CNN) 
 
 ## A. PROJECT SUMMARY
 
