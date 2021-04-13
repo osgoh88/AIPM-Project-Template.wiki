@@ -184,7 +184,8 @@ $ python detect_mask_video.py
 [INFO] loading face mask detector model...
 [INFO] starting video stream...
 
-![Figure 5](https://www.pyimagesearch.com/wp-content/uploads/2020/04/face_mask_detector_plot.png)
+[![Figure5](https://img.youtube.com/vi/zASets2XGAI/0.jpg)](https://www.youtube.com/watch?v=zASets2XGAI "Figure5")
+
 Figure 5: Mask detector in real-time video streams
 
 In Figure 5, you can see that our face mask detector is capable of running in real-time (and is correct in its predictions as well.
@@ -194,7 +195,7 @@ In Figure 5, you can see that our face mask detector is capable of running in re
 ## F.   PROJECT PRESENTATION 
 - [ ]  [Embed youtube video] or [insert your youtube video link like the example below]
 
-[![Ideaku](https://img.youtube.com/vi/1ByNYN1LQAI/0.jpg)](https://www.youtube.com/watch?v=zASets2XGAI "Ideaku")
+[![demo](https://img.youtube.com/vi/zASets2XGAI/0.jpg)](https://www.youtube.com/watch?v=zASets2XGAI "demo")
 
 
 
